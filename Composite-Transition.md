@@ -1,5 +1,3 @@
-## example
-
 Running multiple transitions, the effect can be more flexible, but it is not thread-safe
 
 - Each transition must contain explicit effect parameters in advance
