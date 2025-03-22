@@ -6,24 +6,24 @@ Explore the guides below to master all features.
 ---
 
 ### 🎨 Transition System
-- [Basic Usage](SimpleTransition)
-- [Composite Transitions](CompositeTransition)
-- [Custom Interpolation](InterpolableClass)
-- [Performance Optimization](PerformanceOptimization)
+- [Basic Usage](Simple-Transition)
+- [Composite Transitions](Composite-Transition)
+- [Custom Interpolation](Interpolable-Class)
+- [Performance Optimization](Performance-Optimization)
 
 ### 🔮 MVVM Enhancements
-- [Source Generators](SourceGenerators)
-- [Theme Switching](ThemeSwitching)
-- [Hover Effects](HoverEffects)
-- [Dependency Properties](DependencyProperties)
+- [Source Generators](Source-Generators)
+- [Theme Switching](Theme-Switching)
+- [Hover Effects](Hover-Effects)
+- [Dependency Properties](Dependency-Properties)
 
 ### 🛤️ Path Animation
-- [BezierMove](BezierMove)
-- [PolygonMove](PolygonMove)
-- [CompositeMove](CompositeMove)
+- [BezierMove](Bezier-Move)
+- [PolygonMove](Polygon-Move)
+- [CompositeMove](Composite-Move)
 
 ### ⚙️ Utilities
-- [String Tools](StringTools)
+- [String Tools](String-Tools)
 - [RGB Tool](RGB)
 - [AOP Framework](AOP)
 
