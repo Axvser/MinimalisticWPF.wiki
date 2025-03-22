@@ -61,7 +61,4 @@ Running multiple transitions, some shared mechanism makes them thread-safe
   var transition = Transition.Create([transition1, transition2]);
 
   control.BeginTransition(transition);
-
-  // Transition.DisposeAll();
-  // Transition.Dispose(control);
 ```
