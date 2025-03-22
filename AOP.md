@@ -1,6 +1,6 @@
 Allows you to dynamically override, extend, and intercept methods without modifying the source code of a class
 
-## Mark targets
+## ✨ Mark targets
 
 ```csharp
     internal partial class Class1
@@ -16,7 +16,7 @@ Allows you to dynamically override, extend, and intercept methods without modify
     }
 ```
 
-## Set up custom logic
+## ✨ Set up custom logic
 
 - Method parameters
   - first → Before the method is called
