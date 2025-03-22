@@ -29,3 +29,11 @@ Explore the guides below to master all features.
 
 ### ❓ FAQ
 - [Add SourceGenerator In .NET framework](SourceGenerator-netframework)
+
+### ✅ Best Practices
+
+Will the authors periodically update some of the latest and best code practices to help you better understand how to use this project.
+
+### 🔮 Advanced Topics
+
+Go deep into the underlying implementation of the project to explore more potential value.
