@@ -25,7 +25,7 @@ Explore the guides below to master all features.
 ### ⚙️ Utilities
 - [String Tools](String-Tools)
 - [RGB Tool](RGB)
-- [AOP Framework](AOP) `net`
+- [AOP Framework](AOP) `≥ net5`
 
 ### ❓ FAQ
 - [Add SourceGenerator In .NET framework](SourceGenerator-netframework)
