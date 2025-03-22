@@ -9,7 +9,7 @@ Explore the guides below to master all features.
 - [Basic Usage](Simple-Transition)
 - [Composite Transitions](Composite-Transition)
 - [Custom Interpolation](Interpolable-Class)
-- [Performance Optimization](Performance-Optimization)
+- [Transition Params](Transition-Params)
 
 ### 🔮 MVVM Enhancements
 - [Source Generators](Source-Generators)
