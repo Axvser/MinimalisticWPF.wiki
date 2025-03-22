@@ -33,3 +33,35 @@ The transition is described beforehand and then applied for multiple instances
   control1.BeginTransition(transition);
   control2.BeginTransition(transition);
 ```
+
+## example 3
+
+Running multiple transitions, some shared mechanism makes them thread-safe
+
+- Share a transition parameter
+- A transition can either be terminated manually or a new transition can be started to override the current one
+- Can use the methods provided by Transition to terminate the transition
+
+```csharp
+  var control = new Grid();
+
+  var param = new TransitionParams()
+  {
+      Duration = 3,
+      IsAutoReverse = true,
+      LoopTime = 2,
+  };
+  var transition1 = Transition.Create<Grid>()
+      .SetProperty(x => x.Background, Brushes.Red)
+      .SetParams(param);
+  var transition2 = Transition.Create<Grid>()
+      .SetProperty(x => x.Width, 100)
+      .SetParams(param);
+
+  var transition = Transition.Create([transition1, transition2]);
+
+  control.BeginTransition(transition);
+
+  // Transition.DisposeAll();
+  // Transition.Dispose(control);
+```
