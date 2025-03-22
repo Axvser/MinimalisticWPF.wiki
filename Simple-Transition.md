@@ -92,3 +92,12 @@ You can make the transition immutable with the Compile operation
   control1.BeginTransition(transition);
   control2.BeginTransition(compile);
 ```
+
+## Terminate the transition manually
+
+The simple example is a thread-safe transition effect that automatically interrupts the transition in the original execution if it is started multiple times. The following API allows you to interrupt the transition manually
+
+```csharp
+  Transition.DisposeAll();      // All
+  Transition.Dispose(control);  // Only The Specified
+```
