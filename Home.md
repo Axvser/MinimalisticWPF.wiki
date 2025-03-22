@@ -24,8 +24,8 @@ Explore the guides below to master all features.
 
 ### ⚙️ Utilities
 - [String Tools](StringTools)
-- [Color Management](RGBTools)
-- [AOP Framework](AOPTools)
+- [RGB Tool](RGB)
+- [AOP Framework](AOP)
 
 ### ❓ FAQ
 - [Add SourceGenerator In .NET framework](SourceGenerator-netframework)
