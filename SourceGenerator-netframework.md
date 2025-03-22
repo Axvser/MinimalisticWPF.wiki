@@ -1,15 +1,15 @@
-## 添加`SourceGenerator`到`.NET framework`中
+## Add `SourceGenerator` To `.NET framework`
 
-#### 步骤1. 配置`.csproj`
+#### step 1. edit `.csproj`
 
 ```xml
 <LangVersion>latest</LangVersion>
 ```
 
-#### 步骤2. 添加生成器
+#### step 2. add generator
 
-解决方案 > 引用 > 分析器 > 右键添加 > 找到项目文件中的分析器.dll
+solution > references > analyzer > right-click add > find the analyzer .dll
 
-`...\packages\FastHotKeyForWPF.Generator.1.4.0\analyzers\dotnet\cs\FastHotKeyForWPF.Generator.dll`
+`...\packages\MinimalisticWPF.Generator.2.6.4\analyzers\dotnet\cs\MinimalisticWPF.Generator.dll`
 
-选择并确定添加，就可以开始使用源生成器了！
+Select and confirm add, and you're ready to start using the source generator !
