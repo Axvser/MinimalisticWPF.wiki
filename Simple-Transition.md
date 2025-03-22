@@ -1,3 +1,7 @@
+## example
+
+the following example shows how to make the control background color fade to red
+
 ```csharp
   var control = new Grid();
   control.Transition()
