@@ -6,28 +6,43 @@ Explore the guides below to master all features.
 ---
 
 ### 🎨 Transition System
+
+Is animation a chore in C# ? Never mind, with this tool, everything will be easy.
+
 - [Basic Usage](Simple-Transition)
 - [Composite Transitions](Composite-Transition)
 - [Custom Interpolation](Interpolable-Class)
 - [Transition Params](Transition-Params)
 
 ### 🧩 MVVM Enhancements
+
+Properties in the viewmodel will have complex front-end behavior, and this is done with just a few tags, leaving the source generator to do the rest
+
 - [Source Generators](Source-Generators)
 - [Theme Switching](Theme-Switching)
 - [Hover Effects](Hover-Effects)
 - [Dependency Properties](Dependency-Properties)
 
 ### 🛤️ Path Animation
+
+In the XAML Designer, you can drag and drop control points to draw control movement paths
+
 - [BezierMove](Bezier-Move)
 - [PolygonMove](Polygon-Move)
 - [CompositeMove](Composite-Move)
 
 ### ⚙️ Utilities
+
+Taking advantage of these gadgets can make your development experience more comfortable
+
 - [String Tools](String-Tools)
 - [RGB Tool](RGB)
 - [AOP Framework](AOP) `≥ net5`
 
 ### ❓ FAQ
+
+The author will regularly collect suggestions and summarize those common problems
+
 - [Add SourceGenerator In .NET framework](SourceGenerator-netframework)
 
 ### ✅ Best Practices
