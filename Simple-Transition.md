@@ -1,4 +1,4 @@
-## example 1
+## 🔧 example 1
 
 the following example shows how to make the control background color fade to red
 
@@ -15,7 +15,7 @@ the following example shows how to make the control background color fade to red
       .Start();
 ```
 
-## example 2
+## 🔧 example 2
 
 The transition is described beforehand and then applied for multiple instances
 
@@ -34,7 +34,7 @@ The transition is described beforehand and then applied for multiple instances
   control2.BeginTransition(transition);
 ```
 
-## example 3
+## 🔧 example 3
 
 Running multiple transitions, some shared mechanism makes them thread-safe
 
@@ -63,7 +63,7 @@ Running multiple transitions, some shared mechanism makes them thread-safe
   control.BeginTransition(transition);
 ```
 
-## example 4
+## 🔧 example 4
 
 You can make the transition immutable with the Compile operation
 
@@ -93,7 +93,7 @@ You can make the transition immutable with the Compile operation
   control2.BeginTransition(compile);
 ```
 
-## Terminate the transition manually
+## 🔧 Terminate the transition manually
 
 The simple example is a thread-safe transition effect that automatically interrupts the transition in the original execution if it is started multiple times. The following API allows you to interrupt the transition manually
 
