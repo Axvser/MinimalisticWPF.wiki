@@ -11,7 +11,7 @@ Explore the guides below to master all features.
 - [Custom Interpolation](Interpolable-Class)
 - [Transition Params](Transition-Params)
 
-### 🔮 MVVM Enhancements
+### 🧩 MVVM Enhancements
 - [Source Generators](Source-Generators)
 - [Theme Switching](Theme-Switching)
 - [Hover Effects](Hover-Effects)
