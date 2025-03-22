@@ -62,3 +62,33 @@ Running multiple transitions, some shared mechanism makes them thread-safe
 
   control.BeginTransition(transition);
 ```
+
+## example 4
+
+You can make the transition immutable with the Compile operation
+
+```csharp
+  var control1 = new Grid();
+  var control2 = new Grid();
+
+  var param = new TransitionParams()
+  {
+      Duration = 3,
+      IsAutoReverse = true,
+      LoopTime = 2,
+  };
+  var transition1 = Transition.Create<Grid>()
+      .SetProperty(x => x.Background, Brushes.Red)
+      .SetParams(param);
+  var transition2 = Transition.Create<Grid>()
+      .SetProperty(x => x.Width, 100)
+      .SetParams(param);
+
+  var transition = Transition.Create([transition1, transition2]);
+  var compile = Transition.Compile([transition1, transition2], param, null);
+
+  param.LoopTime = 10;
+
+  control1.BeginTransition(transition);
+  control2.BeginTransition(compile);
+```
