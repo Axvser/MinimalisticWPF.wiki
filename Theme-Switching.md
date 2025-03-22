@@ -1,4 +1,4 @@
-## ✨ light/dark theme
+## ✨ light / dark theme
 
 ```csharp
   [Observable(CanIsolated:true)] // If isolation is enabled, theme effects are not shared between instances, so select as needed
