@@ -25,3 +25,5 @@
       }
   }
 ```
+
+💡 This is often used in conjunction with the source generator's dependency property generation capabilities
