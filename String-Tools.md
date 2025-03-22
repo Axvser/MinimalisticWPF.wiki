@@ -1,4 +1,4 @@
-## StringCatcher Class
+## StringCatcher Class ⚙️
 
 ### Overview
 The `StringCatcher` class provides utility methods for extracting substrings from a given input string based on various patterns and conditions.
@@ -23,7 +23,7 @@ var between = StringCatcher.Between(input, "{", "}"); // Extracts "100" and "200
 
 ---
 
-## StringValidator Class
+## StringValidator Class ⚙️
 
 ### Overview
 The `StringValidator` class provides a fluent interface for validating strings based on various criteria such as length, content, and patterns.
