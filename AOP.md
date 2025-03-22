@@ -1,6 +1,6 @@
 Allows you to dynamically override, extend, and intercept methods without modifying the source code of a class
 
-## Mark
+## Mark targets
 
 ```csharp
     internal partial class Class1
