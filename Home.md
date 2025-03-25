@@ -5,6 +5,17 @@ Explore the guides below to master all features.
 
 ---
 
+### 📜 Version History Matrix
+
+| Version | Highlights | Release Date |
+|---------|------------|--------------|
+| v1.0.0  | Initial release (Transition System, Basic MVVM) | 2023-03-15 |
+| v1.2.0  | Added Path Animation & Particle Effects | 2023-05-20 |
+| v1.5.0  | Source Generator support (.NET 5+) | 2023-08-10 |
+| v2.0.0  | AOP Framework, Theme Switching | 2023-11-05 |
+| v2.3.0  | .NET Framework compatibility patch | 2024-01-30 |
+| v2.5.0  | Enhanced String Utilities (Catcher/Validator) | 2024-04-18 |
+
 ### 🎨 Transition System
 
 Is animation a chore in C# ? Never mind, with this tool, everything will be easy.
