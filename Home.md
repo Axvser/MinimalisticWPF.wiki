@@ -35,8 +35,8 @@ In the XAML Designer, you can drag and drop control points to draw control movem
 
 In the XAML Designer, You can drag and drop shapes to achieve particle effects
 
-- [example](Particle-Effect)
-- [arguments](Particle-Effect-Params)
+- [Linear Particle Effect](Particle-Effect)
+- [Effect Arguments](Particle-Effect-Params)
 
 ### ⚙️ Utilities
 
