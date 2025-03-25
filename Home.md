@@ -31,6 +31,13 @@ In the XAML Designer, you can drag and drop control points to draw control movem
 - [PolygonMove](Polygon-Move)
 - [CompositeMove](Composite-Move)
 
+### ✨ Particle Effect
+
+In the XAML Designer, you can drag and drop control points to draw control movement paths
+
+- [示例](Particle-Effect)
+- [参数](Particle-Effect-Params)
+
 ### ⚙️ Utilities
 
 Taking advantage of these gadgets can make your development experience more comfortable
