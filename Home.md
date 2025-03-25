@@ -42,7 +42,8 @@ In the XAML Designer, You can drag and drop shapes to achieve particle effects
 
 Taking advantage of these gadgets can make your development experience more comfortable
 
-- [String Tools](String-Tools)
+- [String Catcher](String-Catcher)
+- [String Validator](String-Validator)
 - [RGB Tool](RGB)
 - [AOP Framework](AOP) `≥ net5`
 
