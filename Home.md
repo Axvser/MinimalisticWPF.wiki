@@ -15,7 +15,7 @@ Explore the guides below to master all features.
 
 Is animation a chore in C# ? Never mind, with this tool, everything will be easy.
 
-- [Basic Usage](Simple-Transition)
+- [Simple Usage](Simple-Transition)
 - [Composite Transitions](Composite-Transition)
 - [Custom Interpolation](Interpolable-Class)
 - [Transition Params](Transition-Params)
