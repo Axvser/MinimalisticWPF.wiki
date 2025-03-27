@@ -9,7 +9,7 @@ Explore the guides below to master all features.
 
 | Version | Highlights | Release Date |
 |---------|------------|--------------|
-| [v4.5.3](Changes-v4.5.3-pre)  | System topic following …… | 2025-03-27 |
+| [v4.5.3](Changes-v4.5.3)  | System topic following …… | 2025-03-27 |
 
 ### 🎨 Transition System
 
