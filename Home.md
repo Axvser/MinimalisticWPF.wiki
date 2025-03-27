@@ -9,7 +9,7 @@ Explore the guides below to master all features.
 
 | Version | Highlights | Release Date |
 |---------|------------|--------------|
-| [v4.5.0 pre](Changes-v4.5.0-pre)  | Initial release (Transition System, Basic MVVM) | 2025-03-25 |
+| [v4.5.3](Changes-v4.5.3-pre)  | System topic following …… | 2025-03-27 |
 
 ### 🎨 Transition System
 
