@@ -27,7 +27,7 @@ The dynamic theme system uses dark themes by default, but you can enable other o
         private Brush background = InitializeBackground(Brushes.Transparent);
 ```
 
-- 2. 严格限定CanDependency的生效范围
+- 2. Strictly limit the scope of CanDependency
 
 Old : In older versions, the CanHover enabled target implicitly set the CanDependency to true, so it could lead to redundancy of the View and even serious errors
 
