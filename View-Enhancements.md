@@ -1,4 +1,4 @@
-### MainWindow
+### V4.7.0 - pre
 
 （1）The following example shows how to make existing properties of a window automatically load animations based on the current theme, and the window looks different when the mouse hovers over the window under different themes
 
