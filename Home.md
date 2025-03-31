@@ -9,7 +9,8 @@ Explore the guides below to master all features.
 
 | Version | Highlights | Release Date |
 |---------|------------|--------------|
-| [v4.5.3](Changes-v4.5.3)  | System topic following …… | 2025-03-27 |
+| [v4.5.3](Changes-v4.5.3)  | System topic following | 2025-03-27 |
+| [v4.7.0](Changes-v4.7.0)  | Now, you can place past themes and hovers in the View instead of the ViewModel | 2025-04-01 |
 
 ### 🎨 Transition System
 
@@ -20,7 +21,13 @@ Is animation a chore in C# ? Never mind, with this tool, everything will be easy
 - [Custom Interpolation](Interpolable-Class)
 - [Transition Params](Transition-Params)
 
-### 🧩 MVVM Enhancements
+### 🧩 View Enhancements
+
+Properties in the viewmodel will have complex front-end behavior, and this is done with just a few tags, leaving the source generator to do the rest
+
+- [Build themes and hover effects In View](View-Enhancements)
+
+### 🧩 ViewModel Enhancements
 
 Properties in the viewmodel will have complex front-end behavior, and this is done with just a few tags, leaving the source generator to do the rest
 
