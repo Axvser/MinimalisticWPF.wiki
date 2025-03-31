@@ -10,7 +10,7 @@ Explore the guides below to master all features.
 | Version | Highlights | Release Date |
 |---------|------------|--------------|
 | [v4.5.3](Changes-v4.5.3)  | System topic following | 2025-03-27 |
-| [v4.7.0](Changes-v4.7.0)  | Now, you can place past themes and hovers in the View instead of the ViewModel | 2025-04-01 |
+| [v4.7.0](View-Enhancements)  | Now, you can place past themes and hovers in the View instead of the ViewModel | 2025-04-01 |
 
 ### 🎨 Transition System
 
