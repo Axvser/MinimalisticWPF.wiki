@@ -1,4 +1,4 @@
-This example demonstrates how to refresh a frame every 500 milliseconds.
+(1) This example demonstrates how to refresh a frame every 500 milliseconds.
 
 ```csharp
     [MonoBehaviour(500)]
@@ -21,4 +21,10 @@ This example demonstrates how to refresh a frame every 500 milliseconds.
             // Trigger after the Update() is completed
         }
     }
+```
+
+(2) You can call the following method to stop the frame refresh
+
+```csharp
+    SetIsActive(false);
 ```
