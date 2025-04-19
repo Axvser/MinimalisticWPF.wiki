@@ -13,6 +13,7 @@ Explore the guides below to master all features.
 | [v4.7.0](View-Enhancements)  | Now, you can place past themes and hovers in the View instead of the ViewModel | 2025-04-01 |
 | [v4.7.2](Changes-v4.7.2)  | Gradient brush transition support & Click function block generation | 2025-04-13 |
 | [v4.7.5](Changes-v4.7.5)  | Optimized Brush Transitions & Added BrushBuilder & Optimized Brush expression support in Theme feature | 2025-04-14 |
+| [v4.8.0](Changes-v4.8.0)  | Optimize the initial value setting logic & add MonoBehaviour similar to Unity3D | 2025-04-19 |
 
 ### 🎨 Transition System
 
