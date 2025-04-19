@@ -29,6 +29,7 @@ Is animation a chore in C# ? Never mind, with this tool, everything will be easy
 Properties in the viewmodel will have complex front-end behavior, and this is done with just a few tags, leaving the source generator to do the rest
 
 - [Build themes and hover effects In View](View-Enhancements)
+- [MonoBehaviour](Changes-v4.8.0)
 
 ### 🧩 ViewModel Enhancements
 
