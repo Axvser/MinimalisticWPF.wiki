@@ -1,3 +1,5 @@
+### MonoBehaviour
+
 (1) This example demonstrates how to refresh a frame every 500 milliseconds.
 
 ```csharp
