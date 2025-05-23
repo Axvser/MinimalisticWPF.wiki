@@ -51,6 +51,7 @@
 
 ```csharp
     [SubscribeMessageFlows([MessageFlows.UpdateDate, MessageFlows.UpdateName])]
+    // 此特性意味着在类实例化时，已订阅了指定名称的消息流，而不需要手动订阅
     public partial class UserInfoViewModel
     {
         public static class MessageFlows
