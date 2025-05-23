@@ -1,6 +1,4 @@
-# ViewModel
-
-假设我们有一个UserInfoViewModel
+假设我们有一个UserInfoViewModel作为UserControl的DataContext
 
 ## Ⅰ 轻松实现 Mvvm
 
