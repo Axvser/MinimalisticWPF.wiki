@@ -10,6 +10,15 @@
 ### 2. 注册
  
 ```csharp
+        [Constructor]
+        private void SetHotKey()
+        {
+            GlobalHotKey.Register(VirtualModifiers.Ctrl | VirtualModifiers.Alt, VirtualKeys.F1, (s, e) =>
+            {
+                var modifiers = HotKeyHelper.GetModifiers(e.Modifiers); // 修饰符Ctrl+Alt
+                var key = e.Keys; // 键F1 ( 全局快捷方式可以有多个修饰符,但具体的Key仅存在一个有效值 )
+            });
+        }
 ```
 
 ### 3. 注销
@@ -19,6 +28,14 @@
 ### 1. 注册
 
 ```csharp
+        [Constructor]
+        private void SetHotKey()
+        {
+            LocalHotKey.Register(this, [Key.LeftCtrl, Key.F1], (s, e) =>
+            {
+                // 本地快捷方式可以有多个修饰符,也可以有多个非修饰符,仅焦点位于控件时可被触发
+            });
+        }
 ```
 
 ### 2. 注销
