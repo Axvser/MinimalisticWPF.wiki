@@ -41,9 +41,9 @@
 ### 3. 注销
 
 ```csharp
-            LocalHotKey.Unregister(this);
+            GlobalHotKey.Unregister(VirtualModifiers.Ctrl, VirtualKeys.F1);
 
-            LocalHotKey.Unregister(this, [Key.LeftCtrl, Key.A]);
+            GlobalHotKey.Unregister(0x01, 0x7A);
 ```
 
 ## Ⅱ 本地快捷方式
@@ -66,6 +66,9 @@
 ### 2. 注销
 
 ```csharp
+            LocalHotKey.Unregister(this);
+
+            LocalHotKey.Unregister(this, [Key.LeftCtrl, Key.A]);
 ```
 
 ## Ⅲ 组件生成
