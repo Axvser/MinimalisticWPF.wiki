@@ -161,7 +161,7 @@ namespace DynamicTest_MinWpf
 > 基于过渡参数是一个引用类型，这在某些场景下可能导致意外的效果变动，尽管这种情况我没有遇到过，但是原则上必须提供这样的功能
 
 ```csharp
-var control1 = new Grid();
+  var control1 = new Grid();
   var control2 = new Grid();
 
   var param = new TransitionParams()
@@ -180,8 +180,8 @@ var control1 = new Grid();
   var transition = Transition.Create([transition1, transition2]);
   var compile = Transition.Compile([transition1, transition2], param, null);
 
-  param.LoopTime = 10;
+  param.LoopTime = 10; // 假设在这里，过渡参数被意外地修改了
 
-  control1.BeginTransition(transition);
-  control2.BeginTransition(compile);
+  control1.BeginTransition(transition); // 循环 10次，受到引用类型的影响
+  control2.BeginTransition(compile); // 循环 2次，不受外部影响，不可修改
 ```
