@@ -141,7 +141,6 @@
 |                     | `OnHotKeyCovering()` / `OnHotKeyCovered()`| 热键覆盖前/后的扩展点                                                   |
 |                     | `OnHotKeyUpdating()` / `OnHotKeyUpdated()`| 热键更新前/后的扩展点                                                   |
 
-### **关键说明**：
 1. **事件触发顺序**：
    - `HotKeyRegisterSuccessed` / `HotKeyRegisterFailed` 在`IsHotKeyRegistered`变更时触发。
    - `HotKeyInvoking` → `HotKeyInvoked` 在调用`InvokeHotKey()`时依次触发。
