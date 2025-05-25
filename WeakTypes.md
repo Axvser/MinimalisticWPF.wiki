@@ -49,6 +49,8 @@ weakHandlers.RemoveHandler(MyEventHandler);
 
 ## WeakQueue<T>
 
+> 与正常的队列用起来差不多，只是对于其中已经被GC回收的部分，会直接略过，例如 A → B → C，我本应取出 A → B → C，可由于B已被GC回收，我两次取出即可拿到 A → C 而无需取三次
+
 ```csharp
 // 创建弱引用队列
 var queue = new WeakQueue<MyResource>();
