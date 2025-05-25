@@ -30,6 +30,8 @@ wsCache.ForeachCache((client, state) =>
 
 ## WeakDelegate<TDelegate>
 
+> 注意，不要滥用这个类，如果您使用诸如 KeyEventHandler 这样的事件，那它自身就是弱事件模型，与 WeakDelegate<TDelegate> 结合使用将导致意外的GC回收，仅在您遇到了委托导致的内存泄漏时使用该类
+
 ```csharp
 // 创建弱事件处理器集合
 var weakHandlers = new WeakDelegate<EventHandler<EventArgs>>();
