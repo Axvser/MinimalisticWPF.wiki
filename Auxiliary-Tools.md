@@ -23,19 +23,21 @@
 
 ### 2. 捕获
 
-#### 2.1 包含
+> 鼠标悬停在StringCatcher上可以看到它支持的方法，此处演示了部分功能
 
 ```csharp
-```
+var input = "{{1}{2}{3}{4,5,6}{{1}{2,3,4}}}测试文本 works 简单 dw";
 
-#### 2.2 相似
+var levels = StringCatcher.Hierarchical(input).ToList();
+var chinese = StringCatcher.Chinese(input);
+var words = StringCatcher.Words(input);
+var numbers = StringCatcher.Numbers(input);
 
-```csharp
-```
-
-#### 2.3 层级
-
-```csharp
+var level1 = levels[0]; // ["1", "2", "3", "4,5,6", "{{1}{2,3,4}}"]
+var level2 = levels[1]; // ["1", "2,3,4"]
+var chineseWords = chinese.ToList(); // ["测试文本", "简单"]
+var wordsList = words.ToList(); // ["works", "dw"]
+var numbersList = numbers.ToList(); // ["1", "2", "3", "4", "5", "6", "1", "2", "3", "4"]
 ```
 
 ## Ⅱ RGB Ex
