@@ -15,6 +15,8 @@
 
 > 提供原子过渡，一个元素仅运行一个最新激活的过渡
 
+- 1. 用 Fluent API 构建过渡
+
 ```csharp
   var control = new Grid();
   control.Transition()
@@ -26,6 +28,31 @@
           p.LoopTime = 2;
       })
       .Start();
+```
+
+- 2. 用 TransitionBoard 复用过渡
+
+```csharp
+  var control = new Grid();
+
+  var param = new TransitionParams()
+  {
+      Duration = 3,
+      IsAutoReverse = true,
+      LoopTime = 2,
+  };
+  var transition1 = Transition.Create<Grid>()
+      .SetProperty(x => x.Background, Brushes.Red)
+      .SetParams(param);
+  var transition2 = Transition.Create<Grid>()
+      .SetProperty(x => x.Width, 100)
+      .SetParams(param);
+
+  var transition = Transition.Create([transition1, transition2]);
+
+  control.BeginTransition(transition);
+
+  // Transition.Dispose(control);
 ```
 
 ## 并行动画
