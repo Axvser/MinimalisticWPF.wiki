@@ -4,7 +4,7 @@
 
 ### 1. 激活
 
-> 在你的MainWindow中，重写两个函数，或者添加对应的事件以激活全局快捷方式。有一个特殊情况可以省去这一步骤，那就是你的MainWindow使用了本库提供的View功能扩展，这种情况下会在初始化时完成这些激活/释放步骤。 
+> 在你的MainWindow中，重写两个函数，或者添加对应的事件以激活全局快捷方式。有一个特殊情况可以省去这一步骤，那就是你的MainWindow使用了本库提供的View功能扩展，这种情况下会在初始化时将对应事件添加进MainWindow。
 
 ```csharp
         protected override void OnSourceInitialized(EventArgs e)
@@ -23,6 +23,8 @@
 ```
 
 ### 2. 注册
+
+> 即便焦点位于程序外，仍然可以触发
  
 ```csharp
         [Constructor]
@@ -41,6 +43,8 @@
 ## Ⅱ 本地快捷方式
 
 ### 1. 注册
+
+> 仅焦点位于元素时能够触发
 
 ```csharp
         [Constructor]
