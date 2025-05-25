@@ -1,5 +1,11 @@
 ## 📚 目录
 
+- [ Transition System ](TransitionSystem)
+
+> 独立存在的过渡框架，为C#语法构建动画而生，基于更新元素的属性值 (而非依赖属性) 实现过渡效果 .
+
+---
+
 - [ View Ex ](View)
 
 > 仅需为你的控件标记特性，即可实现主题切换过渡、鼠标悬停过渡! 不写Trigger也不写Animation，XAML可以拥有更好的可读性 .  
