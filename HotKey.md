@@ -40,6 +40,12 @@
 
 ### 3. 注销
 
+```csharp
+            LocalHotKey.Unregister(this);
+
+            LocalHotKey.Unregister(this, [Key.LeftCtrl, Key.A]);
+```
+
 ## Ⅱ 本地快捷方式
 
 ### 1. 注册
