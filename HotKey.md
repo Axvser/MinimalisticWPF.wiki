@@ -76,6 +76,23 @@
 ### 1. C#部分
 
 ```csharp
+    [HotKeyComponent]
+    public partial class HotKeyBox : UserControl
+    {
+        partial void OnHotKeyUpdated() // 热键更新后,文本也更新
+        {
+            if (CanDefaultHotKeyText)
+            {
+                Text = key == 0x0000 ?
+                    string.Join(" > ", [.. HotKeyHelper.GetNames(modifiers)]) :
+                    string.Join(" > ", [.. HotKeyHelper.GetNames(modifiers), key.ToString()]);
+            }
+        }
+        partial void OnHotKeyCovered() // 如果其它Box内出现与此Box相同的热键,此Box注册的热键会被覆盖,此时清空文本
+        {
+            Text = string.Empty;
+        }
+    }
 ```
 
 ### 2. XAML部分
