@@ -51,6 +51,23 @@
             DynamicTheme.Apply(typeof(Dark), param);
 ```
 
+- 自定义主题
+  - IThemeAttribute接口必须实现
+  - 构造器具备唯一参数 params object?[]
+
+```csharp
+using MinimalisticWPF.StructuralDesign.Theme;
+
+namespace DynamicTest_MinWpf
+{
+    [AttributeUsage(AttributeTargets.Property, AllowMultiple = false, Inherited = false)]
+    public sealed class GlassAttribute(params object?[] param) : Attribute, IThemeAttribute
+    {
+        public object?[] Parameters { get; set; } = param;
+    }
+}
+```
+
 - 最后，关于主题过渡的参数，需要注意一些问题
   - 若跟随系统主题，Duration不建议超过0.3，系统事件不应耗时过长
   - 不建议界面拥有超大量元素，如果一定有，应选取下述方案
