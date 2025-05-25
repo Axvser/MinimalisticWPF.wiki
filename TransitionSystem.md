@@ -7,7 +7,7 @@
 - 帧计算模块可拆卸、自定义
 - 提供接口以允许任何自定义类参与过渡
 
-## 过渡参数
+## Ⅰ 过渡参数
 
 > TransitionParams类 提供了表格中的内容以描述一个过渡
 
@@ -35,7 +35,7 @@
 |                     | `DefaultPriority`                                                           | 默认优先级                                                           |
 | **方法**            | `Clone()`                                                                   | 实现`ICloneable`接口，调用`DeepCopy()`                               |
 
-## 串行动画
+## Ⅱ 串行动画
 
 > 提供原子过渡，一个元素仅运行一个最新激活的过渡
 
@@ -79,7 +79,7 @@
   // Transition.Dispose(control);
 ```
 
-## 并行动画
+## Ⅲ 并行动画
 
 > 提供非原子过渡，一个元素可以同时执行多个过渡
 
@@ -110,7 +110,7 @@
   // schedulers[1].Dispose();
 ```
 
-## 自定义插值计算模块
+## Ⅳ 自定义插值计算模块
 
 > 构建过渡时，无论使用Fluent API还是TransitionBoard，均可替换指定属性的插值计算逻辑
 
@@ -135,7 +135,7 @@
         }
 ```
 
-## 自定义可过渡类
+## Ⅴ 自定义可过渡类
 
 > 非WPF常见属性也可参与过渡自动生成，且由于依据你自定义插值逻辑执行过渡，效果而言可以很灵活
 
@@ -154,4 +154,34 @@ namespace DynamicTest_MinWpf
         }
     }
 }
+```
+
+## Ⅵ 过渡预编译
+
+> 基于过渡参数是一个引用类型，这在某些场景下可能导致意外的效果变动，尽管这种情况我没有遇到过，但是原则上必须提供这样的功能
+
+```csharp
+var control1 = new Grid();
+  var control2 = new Grid();
+
+  var param = new TransitionParams()
+  {
+      Duration = 3,
+      IsAutoReverse = true,
+      LoopTime = 2,
+  };
+  var transition1 = Transition.Create<Grid>()
+      .SetProperty(x => x.Background, Brushes.Red)
+      .SetParams(param);
+  var transition2 = Transition.Create<Grid>()
+      .SetProperty(x => x.Width, 100)
+      .SetParams(param);
+
+  var transition = Transition.Create([transition1, transition2]);
+  var compile = Transition.Compile([transition1, transition2], param, null);
+
+  param.LoopTime = 10;
+
+  control1.BeginTransition(transition);
+  control2.BeginTransition(compile);
 ```
