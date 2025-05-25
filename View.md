@@ -27,16 +27,16 @@
 
 ## Ⅲ Style定义
 
-- 有关于 Ⅰ 和 Ⅱ 所提供的功能扩展，都是基于 生成代理属性 + 生成效果控制属性 ，若要构建灵活且便于维护的项目 ，Style仍然是必须的 
+> 总的来说， Ⅰ 和 Ⅱ 为主题过渡、悬停过渡功能快速生成了一个框架结构 ，能够设定默认值 ，而 Style 用于修改默认值以实现效果差异化
+
+- 有关于 Ⅰ 和 Ⅱ 所提供的功能扩展，都是基于 生成代理属性 + 生成效果控制属性 ，若要构建灵活且便于维护的项目 ，Style是必须的 
   - 我们以Background属性为例
     - 如果仅使用Hover特性，没有使用Theme特性，则生成`HoveredBackground`与`NoHoveredBackground`属性，修改他们即可直接改变悬停时加载的过渡
     - 如果同时拥有Hover与Theme特性，此处假设有Dark和Light主题
       - DarkHoveredBackground & DarkNoHoveredBackground 用于控制Dark主题下的Background属性
       - LightHoveredBackground & LightNoHoveredBackground 用于控制Light主题下的Background属性
 
-> 总的来说， Ⅰ 和 Ⅱ 为主题过渡、悬停过渡功能快速生成了一个框架结构 ，能够设定默认值 ，而 Style 用于修改默认值以实现效果差异化
-
-- 那，这比起传统实现，有哪些特点呢，不都是用Style吗 ?
+- 这比起传统实现，有哪些特点呢，不都是用Style吗 ?
   - 1. 无Trigger模式，减少XAML中的嵌套
   - 2. 无Animation模式，所有过渡均由库自动计算并加载，减少XAML中的动画定义
 
