@@ -12,6 +12,6 @@
 
 ---
 
-- [ AOP Ex ](Aspect Oriented Programming)
+- [ AOP Ex ](AspectOrientedProgramming)
 
 > 不修改类原有功能而允许你在运行时动态编辑属性读写器、方法的执行逻辑! 有了它，类的功能扩展将无比灵活，特别是为了解决继承树中因基类变更而可能招致的灾难 .
