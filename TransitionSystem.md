@@ -9,7 +9,35 @@
 
 ## 过渡参数
 
+> TransitionParams类 提供了表格中的内容以描述一个过渡
 
+| 分类                | 成员/属性/事件                                                                 | 描述                                                                 |
+|---------------------|------------------------------------------------------------------------------|----------------------------------------------------------------------|
+| **静态实例**         | `TransitionParams.Theme`                                                    | 主题过渡效果的默认参数                                               |
+|                     | `TransitionParams.Hover`                                                    | 悬停过渡效果的默认参数                                               |
+|                     | `TransitionParams.Empty`                                                    | 空过渡效果的默认参数                                                 |
+| **效果参数**         | `FrameRate`                                                                 | 帧率，控制过渡效果的平滑度                                           |
+|                     | `Duration`                                                                  | 持续时间，控制过渡效果的总时长                                       |
+|                     | `Acceleration`                                                              | 加速度，控制过渡效果的速度变化                                       |
+|                     | `IsAutoReverse`                                                             | 是否自动反向播放过渡效果                                             |
+|                     | `LoopTime`                                                                  | 循环次数，控制过渡效果的重复次数                                     |
+|                     | `Priority`                                                                  | 优先级，控制过渡效果的调度优先级                                     |
+|                     | `IsAsync`                                                                   | 是否异步执行过渡效果                                                 |
+| **生命周期事件**     | `Awaked`                                                                    | 过渡效果初始化时触发的事件                                           |
+|                     | `Start`                                                                     | 过渡效果开始时触发的事件                                             |
+|                     | `Update`                                                                    | 过渡效果每帧更新时触发的事件                                         |
+|                     | `LateUpdate`                                                                | 过渡效果每帧更新后触发的事件                                         |
+|                     | `Canceled`                                                                  | 过渡效果被取消时触发的事件                                           |
+|                     | `Completed`                                                                 | 过渡效果完成时触发的事件                                             |
+| **计算属性**         | `DeltaTime`                                                                 | 每帧的时间间隔，根据帧率计算                                         |
+|                     | `FrameCount`                                                                | 总帧数，根据持续时间和帧率计算                                       |
+| **常量**            | `MAX_FPS`                                                                   | 最大帧率限制                                                         |
+|                     | `MIN_FPS`                                                                   | 最小帧率限制                                                         |
+| **默认值**          | `DefaultFrameRate`                                                          | 默认帧率                                                             |
+|                     | `DefaultPriority`                                                           | 默认优先级                                                           |
+| **方法**            | `DeepCopy()`                                                                | 创建当前参数的深拷贝                                                 |
+|                     | `AwakeInvoke()`, `StartInvoke()`, `UpdateInvoke()`, `LateUpdateInvoke()`, `CompletedInvoke()`, `CancledInvoke()` | 触发对应生命周期事件的方法                                           |
+|                     | `Clone()`                                                                   | 实现`ICloneable`接口，调用`DeepCopy()`                               |
 
 ## 串行动画
 
