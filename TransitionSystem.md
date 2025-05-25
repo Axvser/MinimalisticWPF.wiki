@@ -19,9 +19,34 @@
 
 
 
+## 自定义插值计算模块
+
+> 构建过渡时，无论使用Fluent API还是TransitionBoard，均可替换指定属性的插值计算逻辑
+
+```csharp
+        public void LoadTransition()
+        {
+            var control = new Grid();
+            control.Transition()
+                .SetProperty(x => x.Background, Brushes.Red)
+                .SetParams(TransitionParams.Hover)
+                .SetCalculator(nameof(Grid.Background), Interpolate) // 将 Background 的插值逻辑覆写为自定义的插值逻辑 Interpolate
+                .Start();
+        }
+
+        public static List<object?> Interpolate(object? current, object? target, double steps)
+        {
+            List<object?> list = [];
+
+            // 实现自定义的插值逻辑
+
+            return list;
+        }
+```
+
 ## 自定义可过渡类
 
-> 框架上限所在之一，非WPF常见属性也可参与过渡自动生成，且由于依据你自定义插值逻辑执行过渡，效果而言可以很灵活
+> 非WPF常见属性也可参与过渡自动生成，且由于依据你自定义插值逻辑执行过渡，效果而言可以很灵活
 
 ```csharp
 using MinimalisticWPF.StructuralDesign.Animator;
