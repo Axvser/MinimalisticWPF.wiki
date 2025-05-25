@@ -75,6 +75,8 @@
 
 ### 1. C#部分
 
+> 标注控件为 [HotKeyComponent] ，于是一些属性和方法被自动生成，我们只需要实现两个基本的分部方法，就可以用这个控件来接收用户输入并自动注册快捷方式了
+
 ```csharp
     [HotKeyComponent]
     public partial class HotKeyBox : UserControl
@@ -97,5 +99,8 @@
 
 ### 2. XAML部分
 
+> XAML中需要设定KeyDown事件来允许接收键盘事件，需要注意的是，如果元素不可聚焦，需要为元素标注 [Focusable] 或设置 Focusable = true
+
 ```xml
+ KeyDown="OnHotKeyReceived"
 ```
