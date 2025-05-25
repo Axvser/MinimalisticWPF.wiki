@@ -1,11 +1,11 @@
 ## 简介
 
-基于 State ( 状态 ) 的过渡自动加载框架
+基于 State ( 状态 ) 的过渡自动加载框架，旨在为WPF动画提供极简的C#实现
 
-- 旨在为WPF动画提供极简的C#实现
 - 过渡作用于属性而非依赖属性，更加灵活
-- 提供接口以允许任何自定义类参与过渡
+- 线程安全的属性更新，即便过渡在非UI线程启动
 - 帧计算模块可拆卸、自定义
+- 提供接口以允许任何自定义类参与过渡
 
 ## 过渡参数
 
@@ -31,13 +31,9 @@
 |                     | `Completed`                                                                 | 过渡效果完成时触发的事件                                             |
 | **计算属性**         | `DeltaTime`                                                                 | 每帧的时间间隔，根据帧率计算                                         |
 |                     | `FrameCount`                                                                | 总帧数，根据持续时间和帧率计算                                       |
-| **常量**            | `MAX_FPS`                                                                   | 最大帧率限制                                                         |
-|                     | `MIN_FPS`                                                                   | 最小帧率限制                                                         |
 | **默认值**          | `DefaultFrameRate`                                                          | 默认帧率                                                             |
 |                     | `DefaultPriority`                                                           | 默认优先级                                                           |
-| **方法**            | `DeepCopy()`                                                                | 创建当前参数的深拷贝                                                 |
-|                     | `AwakeInvoke()`, `StartInvoke()`, `UpdateInvoke()`, `LateUpdateInvoke()`, `CompletedInvoke()`, `CancledInvoke()` | 触发对应生命周期事件的方法                                           |
-|                     | `Clone()`                                                                   | 实现`ICloneable`接口，调用`DeepCopy()`                               |
+| **方法**            | `Clone()`                                                                   | 实现`ICloneable`接口，调用`DeepCopy()`                               |
 
 ## 串行动画
 
