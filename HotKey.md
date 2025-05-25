@@ -140,15 +140,3 @@
 |                     | `OnHotKeyInvoking()` / `OnHotKeyInvoked()`| 热键触发前/后的扩展点                                                   |
 |                     | `OnHotKeyCovering()` / `OnHotKeyCovered()`| 热键覆盖前/后的扩展点                                                   |
 |                     | `OnHotKeyUpdating()` / `OnHotKeyUpdated()`| 热键更新前/后的扩展点                                                   |
-
-1. **事件触发顺序**：
-   - `HotKeyRegisterSuccessed` / `HotKeyRegisterFailed` 在`IsHotKeyRegistered`变更时触发。
-   - `HotKeyInvoking` → `HotKeyInvoked` 在调用`InvokeHotKey()`时依次触发。
-   - `HotKeyCovering` → `HotKeyCovered` 在调用`CoverHotKey()`时依次触发。
-   - `HotKeyUpdating` → `HotKeyUpdated` 在调用`UpdateHotKey()`时依次触发。
-
-2. **依赖属性变更逻辑**：
-   - 修改`RecordedModifiers`或`RecordedKey`会自动调用`GlobalHotKey.Unregister`和`GlobalHotKey.Register`，并更新`IsHotKeyRegistered`。
-
-3. **扩展点**：
-   - 所有`partial void OnXxx()`方法允许在部分类中扩展逻辑（如日志记录、额外验证等）。
