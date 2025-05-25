@@ -7,8 +7,6 @@
 
 ## WeakCache<TTargetKey, TCacheKey>
 
-### 基本用法
-
 ```csharp
 // 创建一个将字符串与其长度信息关联的缓存
 var cache = new WeakCache<string, LengthInfo>();
@@ -30,14 +28,7 @@ cache.ForeachCache((str, info) =>
 });
 ```
 
-### 主要特性
-- 操作期间自动清理被回收的引用
-- 通过内部锁实现线程安全
-- 基于访问模式的定期清理机制
-
 ## WeakDelegate<TDelegate>
-
-### 基本用法
 
 ```csharp
 // 创建弱事件处理器集合
@@ -54,14 +45,7 @@ invocationList?.Invoke(this, EventArgs.Empty);
 weakHandlers.RemoveHandler(MyEventHandler);
 ```
 
-### 主要特性
-- 防止事件订阅导致的内存泄漏
-- 自动清理已被回收的处理器
-- 线程安全实现
-
 ## WeakQueue<T>
-
-### 基本用法
 
 ```csharp
 // 创建弱引用队列
@@ -84,15 +68,7 @@ if (queue.TryPeek(out var nextItem))
 }
 ```
 
-### 主要特性
-- 标准的队列操作(带弱引用)
-- 自动清理被回收的引用
-- 线程安全实现
-- 实现 `IEnumerable<T>` 接口
-
 ## WeakStack<T>
-
-### 基本用法
 
 ```csharp
 // 创建弱引用堆栈
