@@ -32,7 +32,32 @@
 
 > 提供非原子过渡，一个元素可以同时执行多个过渡
 
+```csharp
+  var control = new Grid();
 
+  var param1 = new TransitionParams()
+  {
+      Duration = 3,
+      IsAutoReverse = true,
+  };
+  var param2 = new TransitionParams()
+  {
+      Duration = 1,
+      LoopTime = 15
+  };
+  var transition1 = Transition.Create<Grid>()
+      .SetProperty(x => x.Background, Brushes.Red)
+      .SetParams(param1);
+  var transition2 = Transition.Create<Grid>()
+      .SetProperty(x => x.Width, 100)
+      .SetProperty(x => x.Height, 100)
+      .SetParams(param2);
+
+  var schedulers = control.BeginTransitions(transition1, transition2);
+
+  // schedulers[0].Dispose();
+  // schedulers[1].Dispose();
+```
 
 ## 自定义插值计算模块
 
