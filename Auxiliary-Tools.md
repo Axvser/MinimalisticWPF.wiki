@@ -75,3 +75,14 @@ var numbersList = numbers.ToList(); // ["1", "2", "3", "4", "5", "6", "1", "2", 
 ## Ⅲ SVG Ex
 
 > 从SVG文件中，自动捕获并拼接所有 d 值，然后自适应到指定的元素内
+
+```csharp
+  var geometry = SVGExtension.FromFile(@"your svg file path"); // 从绝对路径读取SVG图，自动捕获并拼接 d 值以构成 Geometry 对象
+
+  var grid = new Grid()
+  {
+    Width = 100;
+    Height = 100;
+  };
+  var newGeometry = geometry.Adapt(grid); // 令SVG图适应元素尺寸
+```
