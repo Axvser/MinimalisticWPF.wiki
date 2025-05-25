@@ -42,7 +42,7 @@
     }
 ```
 
-## Ⅱ 轻松实现全局通信
+## Ⅱ 轻松实现ViewModel全局通信
 
 - 现在，UserInfo包括了Name、Id、Date数据，而我们希望有一种全局的、统一的方式来通知UserInfo做出数据更新
   - 例如，更新当前所有UserInfo的Date属性为当前时间
