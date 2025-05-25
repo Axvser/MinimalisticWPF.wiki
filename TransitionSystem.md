@@ -81,7 +81,7 @@
 
 ## Ⅲ 并行动画
 
-> 提供非原子过渡，一个元素可以同时执行多个过渡
+> 提供非原子过渡，一个元素可以同时执行多个过渡，特别注意是使用 BeginTransitions 而不是 BeginTransition
 
 ```csharp
   var control = new Grid();
