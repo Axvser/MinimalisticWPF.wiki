@@ -2,6 +2,8 @@
 
 ## Ⅰ 为属性OR方法启用AOP
 
+> 适用 View OR ViewModel ，若包含携带 [AspectOriented] 的 public 属性/方法 ，则自动产生 Proxy 属性 ，通过 Proxy 代理访问属性OR方法
+
 ```csharp
     public partial class Class1
     {
