@@ -13,9 +13,24 @@
 
 ## 串行动画
 
+> 提供原子过渡，一个元素仅运行一个最新激活的过渡
 
+```csharp
+  var control = new Grid();
+  control.Transition()
+      .SetProperty(x=>x.Background,Brushes.Red)
+      .SetParams((p) =>
+      {
+          p.Duration = 3;
+          p.IsAutoReverse = true;
+          p.LoopTime = 2;
+      })
+      .Start();
+```
 
 ## 并行动画
+
+> 提供非原子过渡，一个元素可以同时执行多个过渡
 
 
 
