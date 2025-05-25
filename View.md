@@ -28,7 +28,9 @@
 - 尽管已经为其添加了悬停行为，有关于具体的效果，需要在Style定义
   - 对于Background属性
     - 如果仅使用Hover特性，没有使用Theme特性，则直接生成`HoveredBackground`与`NoHoveredBackground`属性，修改他们即可直接改变悬停时加载的过渡
-    - 如果同时拥有Hover与Theme
+    - 如果同时拥有Hover与Theme特性，此处假设有Dark和Light主题
+      - DarkHoveredBackground & DarkNoHoveredBackground 用于控制Dark主题下的Background属性
+      - LightHoveredBackground & LightNoHoveredBackground 用于控制Light主题下的Background属性
 
 ## Ⅲ 循环帧
 
