@@ -4,7 +4,22 @@
 
 ### 1. 激活
 
+> 在你的MainWindow中，重写两个函数，或者添加对应的事件以激活全局快捷方式。有一个特殊情况可以省去这一步骤，那就是你的MainWindow使用了本库提供的View功能扩展，这种情况下会在初始化时完成这些激活/释放步骤。 
+
 ```csharp
+        protected override void OnSourceInitialized(EventArgs e)
+        {
+            base.OnSourceInitialized(e);
+
+            GlobalHotKey.Awake();
+        }
+
+        protected override void OnClosed(EventArgs e)
+        {
+            GlobalHotKey.Destroy();
+
+            base.OnClosed(e);
+        }
 ```
 
 ### 2. 注册
