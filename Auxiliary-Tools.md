@@ -4,7 +4,7 @@
 
 > 验证字符串、捕获字符串，我对这两个很常用的功能做了封装
 
-### 1. Fluent API 字符串验证
+### 1. 字符串验证
 
 ```csharp
   var validator = new StringValidator()
