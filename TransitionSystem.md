@@ -21,4 +21,19 @@
 
 ## 自定义可过渡类
 
+```csharp
+using MinimalisticWPF.StructuralDesign.Animator;
 
+namespace DynamicTest_MinWpf
+{
+    public class MyClass : IInterpolable
+    {
+        public List<object?> Interpolate(object? current, object? target, int steps)
+        {
+            // 要求你提供一个统一方法，计算从 current 到 target 的插值集合 , 总计 steps 个插值
+
+            // 发挥你的想象力，不仅仅是线性插值，一切皆有可能
+        }
+    }
+}
+```
