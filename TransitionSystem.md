@@ -21,6 +21,8 @@
 
 ## 自定义可过渡类
 
+> 框架上限所在之一，非WPF常见属性也可参与过渡自动生成，且由于依据你自定义插值逻辑执行过渡，效果而言可以很灵活
+
 ```csharp
 using MinimalisticWPF.StructuralDesign.Animator;
 
