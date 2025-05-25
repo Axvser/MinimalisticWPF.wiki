@@ -2,7 +2,7 @@
 
 ## Ⅰ 主题切换
 
-如果你希望属性可以在主题发生切换时自动加载过渡效果……
+- 如果你希望属性可以在主题发生切换时自动加载过渡效果……
 
 ```csharp
     [Theme(nameof(Background), typeof(Dark), ["#1e1e1e"])]
@@ -13,9 +13,53 @@
     }
 ```
 
+- Theme特性的第三个参数
+  - 是一个对象数组
+  - 用于构造值，例如 ["White"] 声明了 Background 在 Light 主题下应为 白色
+  - TransitionSystem中6种支持自动过渡的目标均可构造，因此类似于 " 玻璃圆角 " 也可作为主题
+  - Brush具备一些特殊优化
+    - 可以传入 App.Xaml 中定义的静态资源的 Key ( 也就是说可以是任意画刷 ，而不局限于纯色画刷 )
+    - 可以传入 public static w-r 字段/属性的名称
+
+- 依据需求，我们可以令程序 `跟随系统主题` or `手动设定主题`，只需在 App.cs 中执行下述语句
+  - FollowSystem 在系统主题发生切换时，启动程序的主题切换，若读取系统主题失败，使用指定的默认值
+  - StartWith 手动指定初始主题，并在需要时手动切换主题
+
+```csharp
+    public partial class App : Application
+    {
+        public App()
+        {
+            DynamicTheme.FollowSystem(typeof(Dark));
+            DynamicTheme.StartWith(typeof(Dark));
+        }
+    }
+```
+
+- 手动切换主题
+
+```csharp
+            var param = new TransitionParams() // 自定义参数
+            {
+                Duration = 0.5,
+                FrameRate = 30,
+            };
+
+            TransitionParams.Theme.Duration = 0.2; // 全局共享参数 ( 默认参数 )
+
+            DynamicTheme.Apply(typeof(Dark));
+            DynamicTheme.Apply(typeof(Dark), param);
+```
+
+- 最后，关于主题过渡的参数，需要注意一些问题
+  - 若跟随系统主题，Duration不建议超过0.3，系统事件不应耗时过长
+  - 不建议界面拥有超大量元素，如果一定有，应选取下述方案
+    - 1. 降低 FrameRate ，极限情况下 ，直接设定为 0 ，仅加载1帧
+    - 2. 切换Theme要求重启程序
+
 ## Ⅱ 悬停交互
 
-- 如果你希望鼠标悬停时，属性可以加载过渡效果……
+- 如果你希望鼠标悬停时，属性可以加载过渡效果…… ( 悬停不同于主题，它的效果需要在Style内设定，参照 Ⅲ )
 
 ```csharp
     [Hover([nameof(Background), nameof(Foreground)])]
