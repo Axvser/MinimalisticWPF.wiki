@@ -44,6 +44,33 @@ var numbersList = numbers.ToList(); // ["1", "2", "3", "4", "5", "6", "1", "2", 
 
 > 引用类型操作RGBA值，并且A值可以改用Opacity值去操作
 
+```csharp
+  // 一些颜色数据
+  string colorText = "Red";
+  Color color = Color.FromArgb(0, 0, 0, 0);
+  Brush brush = Brushes.Red;
+
+  // 统一的解析方式
+  RGB rgb1 = RGB.FromString(colorText);
+  RGB rgb2 = RGB.FromColor(color);
+  RGB rgb3 = RGB.FromBrush(brush);
+
+  // 基于RGBA值进行比较
+  bool result = rgb1.Equals(rgb3);
+  // 基于RGBA值计算哈希
+  int hash = rgb1.GetHashCode();
+
+  // 直接修改RGBA属性值
+  rgb2.A = rgb1.A;
+  rgb2.R = rgb1.R;
+  rgb2.G = rgb1.G;
+  rgb2.B = rgb1.B;
+  rgb2.Opacity = 0.5; // A 与 Opacity 被修改后，都会同时作用于对方
+
+  // 读取Color或Brush
+  color = rgb2.Color;
+  brush = rgb2.Brush;
+```
 
 ## Ⅲ SVG Ex
 
