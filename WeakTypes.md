@@ -7,7 +7,7 @@
 
 ## WeakCache<TTargetKey, TCacheKey>
 
-> 注意，若您永远不调用 ForeachCache 操作，那么即便对象能被回收，其弱引用仍会占据一定空间，这是不好的实践
+> 注意，若您永远不调用 ForeachCache 操作，也不调用 TryGetCache 操作，那么即便对象与对应的缓存能被回收，其弱引用仍会占据一定空间，这是不好的实践
 
 ```csharp
 // 管理所有活跃的WebSocket连接
