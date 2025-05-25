@@ -8,23 +8,23 @@
 ## WeakCache<TTargetKey, TCacheKey>
 
 ```csharp
-// 创建一个将字符串与其长度信息关联的缓存
-var cache = new WeakCache<string, LengthInfo>();
+// 管理所有活跃的WebSocket连接
+var wsCache = new WeakCache<WebSocketClient, SessionState>();
 
-// 添加或更新条目
-var myString = "Hello";
-cache.AddOrUpdate(myString, new LengthInfo(myString.Length));
+// 新连接建立时
+wsCache.AddOrUpdate(client, new SessionState {
+    UserId = userId,
+    ConnectTime = DateTime.Now
+});
 
-// 检索条目
-if (cache.TryGetCache(myString, out var lengthInfo))
+// 定时任务：向所有连接发送心跳
+wsCache.ForeachCache((client, state) => 
 {
-    Console.WriteLine($"长度: {lengthInfo.Value}");
-}
-
-// 处理所有存活的条目
-cache.ForeachCache((str, info) => 
-{
-    Console.WriteLine($"{str} 的长度是 {info.Value}");
+    if (DateTime.Now - state.LastHeartbeatTime > HeartbeatInterval)
+    {
+        client.Send(new HeartbeatMessage());
+        state.LastHeartbeatTime = DateTime.Now;
+    }
 });
 ```
 
