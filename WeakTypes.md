@@ -72,6 +72,8 @@ if (queue.TryPeek(out var nextItem))
 
 ## WeakStack<T>
 
+> 与正常的栈用起来差不多，只是对于其中已经被GC回收的部分，会直接略过，例如 A → B → C ，我原本应取出 C → B → A ，可由于B已被GC回收，我两次出栈操作即可返回 C → A 而无需三次出栈
+
 ```csharp
 // 创建弱引用堆栈
 var stack = new WeakStack<MyResource>();
