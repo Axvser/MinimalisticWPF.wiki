@@ -18,19 +18,29 @@
 
 ## Ⅱ 动态编辑实例的功能
 
+- 参数解释
+  - 参数1. 目标属性OR方法的名字 
+  - 参数2. 添加属性OR方法被调用前的逻辑
+  - 参数3. 覆盖属性OR方法的逻辑
+  - 参数4. 添加属性OR方法被调用后的逻辑
+
+- object? (para, prev) => 委托解释
+  - para 属性/方法在被触发时接收到的原始参数
+  - prev 上一个环节返回的 object? 值
+
 ```csharp
   var c1 = new Class1();
 
   c1.Proxy.SetMethod(nameof(c1.Action),
-      (para, last) => { MessageBox.Show("Intercept method"); return null; },
+      (para, prev) => { MessageBox.Show("Intercept method"); return null; },
       null,
       null);
   c1.Proxy.SetPropertyGetter(nameof(c1.Property),
-      (para, last) => { MessageBox.Show("Intercept getter"); return null; },
+      (para, prev) => { MessageBox.Show("Intercept getter"); return null; },
       null,
       null);
   c1.Proxy.SetPropertySetter(nameof(c1.Property),
-      (para, last) => { MessageBox.Show("Intercept setter"); return null; },
+      (para, prev) => { MessageBox.Show("Intercept setter"); return null; },
       null,
       null);
 ```
